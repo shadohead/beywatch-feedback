@@ -11,4 +11,4 @@ The most useful details are:
 - What's wrong: a misread combo, a wrong part name, a missing or duplicate event, a stat that looks off
 - For tournament data: a link to the original report (WBO post, MetaBeys event) if you have one
 
-Combo lines are parsed automatically from thousands of community reports, so when one is wrong we fix the parser rule that misread it, which usually fixes other rows too.
+Thanks for helping keep the data accurate!
